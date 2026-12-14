@@ -49,7 +49,7 @@ repos:
       - id: clang-format
   # ESLint for linting JavaScript and TypeScript files
   - repo: https://github.com/pre-commit/mirrors-eslint
-    rev: "v10.16.0"
+    rev: "v10.17.0"
     hooks:
       - id: eslint
   # Runs mypy to check Python type annotations.
